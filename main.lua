@@ -1,0 +1,691 @@
+local VortexSpy = Instance.new("ScreenGui")
+VortexSpy.Parent = game.CoreGui
+VortexSpy.Name = "VortexSpy"
+VortexSpy.Enabled = true
+VortexSpy.ResetOnSpawn = false
+VortexSpy.IgnoreGuiInset = true
+
+
+local Main = Instance.new("Frame")
+Main.Parent = VortexSpy
+Main.Name = "Main"
+Main.BorderColor3 = Color3.new(0, 0, 0)
+Main.BorderMode = Enum.BorderMode.Outline
+Main.BorderSizePixel = 0
+Main.Interactable = true
+Main.Rotation = 0
+Main.Visible = true
+Main.AnchorPoint = Vector2.new(0, 0)
+Main.BackgroundColor3 = Color3.new(0, 130.0000074505806, 195.0000035762787)
+Main.BackgroundTransparency = 0
+Main.LayoutOrder = 0
+Main.Position = UDim2.new(0.11621621251106262, 0, 0.26567164063453674, 0)
+Main.Size = UDim2.new(0.5387387275695801, 0, 0.447761207818985, 0)
+Main.ZIndex = 1
+Main.ClipsDescendants = false
+
+
+local Top = Instance.new("Frame")
+Top.Parent = Main
+Top.Name = "Top"
+Top.BorderColor3 = Color3.new(0, 0, 0)
+Top.BorderMode = Enum.BorderMode.Outline
+Top.BorderSizePixel = 0
+Top.Interactable = true
+Top.Rotation = 0
+Top.Visible = true
+Top.AnchorPoint = Vector2.new(0, 0)
+Top.BackgroundColor3 = Color3.new(0, 100.00000163912773, 150.0000062584877)
+Top.BackgroundTransparency = 0
+Top.LayoutOrder = 0
+Top.Position = UDim2.new(0, 0, 0, 0)
+Top.Size = UDim2.new(1, 0, 0.12999999523162842, 0)
+Top.ZIndex = 1
+Top.ClipsDescendants = false
+
+
+local Title = Instance.new("TextLabel")
+Title.Parent = Top
+Title.Name = "Title"
+Title.Visible = true
+Title.AnchorPoint = Vector2.new(0, 0)
+Title.BackgroundColor3 = Color3.new(255, 255, 255)
+Title.BackgroundTransparency = 1
+Title.LayoutOrder = 0
+Title.Position = UDim2.new(0, 0, 0, 0)
+Title.Size = UDim2.new(0.5, 0, 1, 0)
+Title.ZIndex = 1
+Title.ClipsDescendants = false
+Title.Text = "VortexSpy"
+Title.TextColor3 = Color3.new(255, 255, 255)
+Title.RichText = false
+Title.TextScaled = true
+Title.TextSize = 14
+Title.TextStrokeColor3 = Color3.new(0, 0, 0)
+Title.TextStrokeTransparency = 1
+Title.TextTransparency = 0
+Title.TextWrapped = true
+Title.TextXAlignment = Enum.TextXAlignment.Left
+Title.TextYAlignment = Enum.TextYAlignment.Center
+Title.Interactable = true
+Title.Rotation = 0
+
+
+local UIPadding = Instance.new("UIPadding")
+UIPadding.Parent = Top
+UIPadding.Name = "UIPadding"
+UIPadding.PaddingBottom = UDim.new(0, 3)
+UIPadding.PaddingTop = UDim.new(0, 3)
+UIPadding.PaddingLeft = UDim.new(0, 5)
+UIPadding.PaddingRight = UDim.new(0, 0)
+
+
+local ServerLogs = Instance.new("ScrollingFrame")
+ServerLogs.Parent = Main
+ServerLogs.Name = "ServerLogs"
+ServerLogs.Visible = true
+ServerLogs.AnchorPoint = Vector2.new(0, 0)
+ServerLogs.BackgroundColor3 = Color3.new(0, 120.00000044703484, 180.00000447034836)
+ServerLogs.BackgroundTransparency = 0
+ServerLogs.LayoutOrder = 0
+ServerLogs.Position = UDim2.new(0, 0, 0.12999999523162842, 25)
+ServerLogs.Size = UDim2.new(0.2770000100135803, 0, 0.8700000047683716, -25)
+ServerLogs.ZIndex = 1
+ServerLogs.ClipsDescendants = true
+ServerLogs.Interactable = true
+ServerLogs.AutomaticCanvasSize = Enum.AutomaticSize.None
+ServerLogs.CanvasSize = UDim2.new(0, 0, 2, 0)
+ServerLogs.ScrollBarImageColor3 = Color3.new(255, 255, 255)
+ServerLogs.ScrollBarImageTransparency = 0
+ServerLogs.ScrollBarThickness = 5
+ServerLogs.ScrollingDirection = Enum.ScrollingDirection.XY
+ServerLogs.ScrollingEnabled = true
+
+
+local EventExemple = Instance.new("TextButton")
+EventExemple.Parent = ServerLogs
+EventExemple.Name = "EventExemple"
+EventExemple.Visible = false
+EventExemple.AnchorPoint = Vector2.new(0, 0)
+EventExemple.BackgroundColor3 = Color3.new(0, 157.0000058412552, 236.00001633167267)
+EventExemple.BackgroundTransparency = 0
+EventExemple.LayoutOrder = 0
+EventExemple.Position = UDim2.new(0, 0, 0, 0)
+EventExemple.Size = UDim2.new(1, 0, 0, 30)
+EventExemple.ZIndex = 1
+EventExemple.ClipsDescendants = false
+EventExemple.Text = "Event Name"
+EventExemple.TextColor3 = Color3.new(255, 255, 255)
+EventExemple.RichText = false
+EventExemple.TextScaled = false
+EventExemple.TextSize = 16
+EventExemple.TextStrokeColor3 = Color3.new(0, 0, 0)
+EventExemple.TextStrokeTransparency = 1
+EventExemple.TextTransparency = 0
+EventExemple.TextWrapped = false
+EventExemple.TextXAlignment = Enum.TextXAlignment.Center
+EventExemple.TextYAlignment = Enum.TextYAlignment.Center
+EventExemple.AutoButtonColor = true
+EventExemple.Interactable = true
+EventExemple.Modal = false
+EventExemple.Rotation = 0
+
+
+local Type = Instance.new("Frame")
+Type.Parent = EventExemple
+Type.Name = "Type"
+Type.BorderColor3 = Color3.new(0, 0, 0)
+Type.BorderMode = Enum.BorderMode.Outline
+Type.BorderSizePixel = 0
+Type.Interactable = true
+Type.Rotation = 0
+Type.Visible = true
+Type.AnchorPoint = Vector2.new(0, 0)
+Type.BackgroundColor3 = Color3.new(255, 170.0000050663948, 0)
+Type.BackgroundTransparency = 0
+Type.LayoutOrder = 0
+Type.Position = UDim2.new(0, 0, 0, 0)
+Type.Size = UDim2.new(0, 5, 1, 0)
+Type.ZIndex = 1
+Type.ClipsDescendants = false
+
+
+local FunctionExemple = Instance.new("TextButton")
+FunctionExemple.Parent = ServerLogs
+FunctionExemple.Name = "FunctionExemple"
+FunctionExemple.Visible = false
+FunctionExemple.AnchorPoint = Vector2.new(0, 0)
+FunctionExemple.BackgroundColor3 = Color3.new(0, 147.00000643730164, 221.00001722574234)
+FunctionExemple.BackgroundTransparency = 0
+FunctionExemple.LayoutOrder = 0
+FunctionExemple.Position = UDim2.new(0, 0, 0, 0)
+FunctionExemple.Size = UDim2.new(1, 0, 0, 30)
+FunctionExemple.ZIndex = 1
+FunctionExemple.ClipsDescendants = false
+FunctionExemple.Text = "Function Name"
+FunctionExemple.TextColor3 = Color3.new(255, 255, 255)
+FunctionExemple.RichText = false
+FunctionExemple.TextScaled = false
+FunctionExemple.TextSize = 16
+FunctionExemple.TextStrokeColor3 = Color3.new(0, 0, 0)
+FunctionExemple.TextStrokeTransparency = 1
+FunctionExemple.TextTransparency = 0
+FunctionExemple.TextWrapped = false
+FunctionExemple.TextXAlignment = Enum.TextXAlignment.Center
+FunctionExemple.TextYAlignment = Enum.TextYAlignment.Center
+FunctionExemple.AutoButtonColor = true
+FunctionExemple.Interactable = true
+FunctionExemple.Modal = false
+FunctionExemple.Rotation = 0
+
+
+local Type = Instance.new("Frame")
+Type.Parent = FunctionExemple
+Type.Name = "Type"
+Type.BorderColor3 = Color3.new(0, 0, 0)
+Type.BorderMode = Enum.BorderMode.Outline
+Type.BorderSizePixel = 0
+Type.Interactable = true
+Type.Rotation = 0
+Type.Visible = true
+Type.AnchorPoint = Vector2.new(0, 0)
+Type.BackgroundColor3 = Color3.new(255, 170.0000050663948, 255)
+Type.BackgroundTransparency = 0
+Type.LayoutOrder = 0
+Type.Position = UDim2.new(0, 0, 0, 0)
+Type.Size = UDim2.new(0, 5, 1, 0)
+Type.ZIndex = 1
+Type.ClipsDescendants = false
+
+
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.Parent = ServerLogs
+UIListLayout.Name = "UIListLayout"
+UIListLayout.Padding = UDim.new(0, 0)
+UIListLayout.FillDirection = Enum.FillDirection.Vertical
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Wraps = false
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+UIListLayout.HorizontalFlex = Enum.UIFlexAlignment.None
+UIListLayout.ItemLineAlignment = Enum.ItemLineAlignment.Automatic
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Top
+UIListLayout.VerticalFlex = Enum.UIFlexAlignment.None
+
+
+local Category = Instance.new("Frame")
+Category.Parent = Main
+Category.Name = "Category"
+Category.BorderColor3 = Color3.new(0, 0, 0)
+Category.BorderMode = Enum.BorderMode.Outline
+Category.BorderSizePixel = 0
+Category.Interactable = true
+Category.Rotation = 0
+Category.Visible = true
+Category.AnchorPoint = Vector2.new(0, 0)
+Category.BackgroundColor3 = Color3.new(0, 110.00000104308128, 165.00000536441803)
+Category.BackgroundTransparency = 0
+Category.LayoutOrder = 0
+Category.Position = UDim2.new(0, 0, 0.12999999523162842, 0)
+Category.Size = UDim2.new(0.2770000100135803, 0, 0, 25)
+Category.ZIndex = 1
+Category.ClipsDescendants = false
+
+
+local Server = Instance.new("TextButton")
+Server.Parent = Category
+Server.Name = "Server"
+Server.Visible = true
+Server.AnchorPoint = Vector2.new(0, 0)
+Server.BackgroundColor3 = Color3.new(0, 110.00000104308128, 165.00000536441803)
+Server.BackgroundTransparency = 0
+Server.LayoutOrder = 0
+Server.Position = UDim2.new(0, 0, 0, 0)
+Server.Size = UDim2.new(0.5, 0, 1, 0)
+Server.ZIndex = 1
+Server.ClipsDescendants = false
+Server.Text = "Server"
+Server.TextColor3 = Color3.new(255, 255, 255)
+Server.RichText = false
+Server.TextScaled = false
+Server.TextSize = 14
+Server.TextStrokeColor3 = Color3.new(0, 0, 0)
+Server.TextStrokeTransparency = 1
+Server.TextTransparency = 0
+Server.TextWrapped = false
+Server.TextXAlignment = Enum.TextXAlignment.Center
+Server.TextYAlignment = Enum.TextYAlignment.Center
+Server.AutoButtonColor = true
+Server.Interactable = true
+Server.Modal = false
+Server.Rotation = 0
+
+
+local Client = Instance.new("TextButton")
+Client.Parent = Category
+Client.Name = "Client"
+Client.Visible = true
+Client.AnchorPoint = Vector2.new(1, 0)
+Client.BackgroundColor3 = Color3.new(0, 110.00000104308128, 165.00000536441803)
+Client.BackgroundTransparency = 0
+Client.LayoutOrder = 0
+Client.Position = UDim2.new(1, 0, 0, 0)
+Client.Size = UDim2.new(0.5, 0, 1, 0)
+Client.ZIndex = 1
+Client.ClipsDescendants = false
+Client.Text = "Client"
+Client.TextColor3 = Color3.new(255, 255, 255)
+Client.RichText = false
+Client.TextScaled = false
+Client.TextSize = 14
+Client.TextStrokeColor3 = Color3.new(0, 0, 0)
+Client.TextStrokeTransparency = 1
+Client.TextTransparency = 0
+Client.TextWrapped = false
+Client.TextXAlignment = Enum.TextXAlignment.Center
+Client.TextYAlignment = Enum.TextYAlignment.Center
+Client.AutoButtonColor = true
+Client.Interactable = true
+Client.Modal = false
+Client.Rotation = 0
+
+
+local ScriptView = Instance.new("ScrollingFrame")
+ScriptView.Parent = Main
+ScriptView.Name = "ScriptView"
+ScriptView.Visible = true
+ScriptView.AnchorPoint = Vector2.new(0, 0)
+ScriptView.BackgroundColor3 = Color3.new(0, 170.0000050663948, 255)
+ScriptView.BackgroundTransparency = 0
+ScriptView.LayoutOrder = 0
+ScriptView.Position = UDim2.new(0.2750000059604645, 0, 0.12999999523162842, 0)
+ScriptView.Size = UDim2.new(0.7250000238418579, 0, 0.6033334136009216, 0)
+ScriptView.ZIndex = 1
+ScriptView.ClipsDescendants = true
+ScriptView.Interactable = true
+ScriptView.AutomaticCanvasSize = Enum.AutomaticSize.None
+ScriptView.CanvasSize = UDim2.new(0, 0, 2, 0)
+ScriptView.ScrollBarImageColor3 = Color3.new(255, 255, 255)
+ScriptView.ScrollBarImageTransparency = 0
+ScriptView.ScrollBarThickness = 5
+ScriptView.ScrollingDirection = Enum.ScrollingDirection.XY
+ScriptView.ScrollingEnabled = true
+
+
+local Code = Instance.new("TextLabel")
+Code.Parent = ScriptView
+Code.Name = "Code"
+Code.Visible = true
+Code.AnchorPoint = Vector2.new(0, 0)
+Code.BackgroundColor3 = Color3.new(255, 255, 255)
+Code.BackgroundTransparency = 1
+Code.LayoutOrder = 0
+Code.Position = UDim2.new(0, 0, 0, 0)
+Code.Size = UDim2.new(1, 0, 1, 0)
+Code.ZIndex = 1
+Code.ClipsDescendants = false
+Code.Text = "Script here"
+Code.TextColor3 = Color3.new(255, 255, 255)
+Code.RichText = true
+Code.TextScaled = false
+Code.TextSize = 16
+Code.TextStrokeColor3 = Color3.new(0, 0, 0)
+Code.TextStrokeTransparency = 1
+Code.TextTransparency = 0
+Code.TextWrapped = true
+Code.TextXAlignment = Enum.TextXAlignment.Left
+Code.TextYAlignment = Enum.TextYAlignment.Top
+Code.Interactable = true
+Code.Rotation = 0
+
+
+local UIPadding = Instance.new("UIPadding")
+UIPadding.Parent = ScriptView
+UIPadding.Name = "UIPadding"
+UIPadding.PaddingBottom = UDim.new(0, 3)
+UIPadding.PaddingTop = UDim.new(0, 3)
+UIPadding.PaddingLeft = UDim.new(0, 3)
+UIPadding.PaddingRight = UDim.new(0, 3)
+
+
+local ClientLogs = Instance.new("ScrollingFrame")
+ClientLogs.Parent = Main
+ClientLogs.Name = "ClientLogs"
+ClientLogs.Visible = false
+ClientLogs.AnchorPoint = Vector2.new(0, 0)
+ClientLogs.BackgroundColor3 = Color3.new(0, 120.00000044703484, 180.00000447034836)
+ClientLogs.BackgroundTransparency = 0
+ClientLogs.LayoutOrder = 0
+ClientLogs.Position = UDim2.new(0, 0, 0.12999999523162842, 25)
+ClientLogs.Size = UDim2.new(0.2770000100135803, 0, 0.8700000047683716, -25)
+ClientLogs.ZIndex = 1
+ClientLogs.ClipsDescendants = true
+ClientLogs.Interactable = true
+ClientLogs.AutomaticCanvasSize = Enum.AutomaticSize.None
+ClientLogs.CanvasSize = UDim2.new(0, 0, 2, 0)
+ClientLogs.ScrollBarImageColor3 = Color3.new(255, 255, 255)
+ClientLogs.ScrollBarImageTransparency = 0
+ClientLogs.ScrollBarThickness = 5
+ClientLogs.ScrollingDirection = Enum.ScrollingDirection.XY
+ClientLogs.ScrollingEnabled = true
+
+
+local EventExemple = Instance.new("TextButton")
+EventExemple.Parent = ClientLogs
+EventExemple.Name = "EventExemple"
+EventExemple.Visible = false
+EventExemple.AnchorPoint = Vector2.new(0, 0)
+EventExemple.BackgroundColor3 = Color3.new(0, 157.0000058412552, 236.00001633167267)
+EventExemple.BackgroundTransparency = 0
+EventExemple.LayoutOrder = 0
+EventExemple.Position = UDim2.new(0, 0, 0, 0)
+EventExemple.Size = UDim2.new(1, 0, 0, 30)
+EventExemple.ZIndex = 1
+EventExemple.ClipsDescendants = false
+EventExemple.Text = "Event Name"
+EventExemple.TextColor3 = Color3.new(255, 255, 255)
+EventExemple.RichText = false
+EventExemple.TextScaled = false
+EventExemple.TextSize = 16
+EventExemple.TextStrokeColor3 = Color3.new(0, 0, 0)
+EventExemple.TextStrokeTransparency = 1
+EventExemple.TextTransparency = 0
+EventExemple.TextWrapped = false
+EventExemple.TextXAlignment = Enum.TextXAlignment.Center
+EventExemple.TextYAlignment = Enum.TextYAlignment.Center
+EventExemple.AutoButtonColor = true
+EventExemple.Interactable = true
+EventExemple.Modal = false
+EventExemple.Rotation = 0
+
+
+local Type = Instance.new("Frame")
+Type.Parent = EventExemple
+Type.Name = "Type"
+Type.BorderColor3 = Color3.new(0, 0, 0)
+Type.BorderMode = Enum.BorderMode.Outline
+Type.BorderSizePixel = 0
+Type.Interactable = true
+Type.Rotation = 0
+Type.Visible = true
+Type.AnchorPoint = Vector2.new(0, 0)
+Type.BackgroundColor3 = Color3.new(255, 170.0000050663948, 0)
+Type.BackgroundTransparency = 0
+Type.LayoutOrder = 0
+Type.Position = UDim2.new(0, 0, 0, 0)
+Type.Size = UDim2.new(0, 5, 1, 0)
+Type.ZIndex = 1
+Type.ClipsDescendants = false
+
+
+local FunctionExemple = Instance.new("TextButton")
+FunctionExemple.Parent = ClientLogs
+FunctionExemple.Name = "FunctionExemple"
+FunctionExemple.Visible = false
+FunctionExemple.AnchorPoint = Vector2.new(0, 0)
+FunctionExemple.BackgroundColor3 = Color3.new(0, 147.00000643730164, 221.00001722574234)
+FunctionExemple.BackgroundTransparency = 0
+FunctionExemple.LayoutOrder = 0
+FunctionExemple.Position = UDim2.new(0, 0, 0, 0)
+FunctionExemple.Size = UDim2.new(1, 0, 0, 30)
+FunctionExemple.ZIndex = 1
+FunctionExemple.ClipsDescendants = false
+FunctionExemple.Text = "Function Name"
+FunctionExemple.TextColor3 = Color3.new(255, 255, 255)
+FunctionExemple.RichText = false
+FunctionExemple.TextScaled = false
+FunctionExemple.TextSize = 16
+FunctionExemple.TextStrokeColor3 = Color3.new(0, 0, 0)
+FunctionExemple.TextStrokeTransparency = 1
+FunctionExemple.TextTransparency = 0
+FunctionExemple.TextWrapped = false
+FunctionExemple.TextXAlignment = Enum.TextXAlignment.Center
+FunctionExemple.TextYAlignment = Enum.TextYAlignment.Center
+FunctionExemple.AutoButtonColor = true
+FunctionExemple.Interactable = true
+FunctionExemple.Modal = false
+FunctionExemple.Rotation = 0
+
+
+local Type = Instance.new("Frame")
+Type.Parent = FunctionExemple
+Type.Name = "Type"
+Type.BorderColor3 = Color3.new(0, 0, 0)
+Type.BorderMode = Enum.BorderMode.Outline
+Type.BorderSizePixel = 0
+Type.Interactable = true
+Type.Rotation = 0
+Type.Visible = true
+Type.AnchorPoint = Vector2.new(0, 0)
+Type.BackgroundColor3 = Color3.new(255, 170.0000050663948, 255)
+Type.BackgroundTransparency = 0
+Type.LayoutOrder = 0
+Type.Position = UDim2.new(0, 0, 0, 0)
+Type.Size = UDim2.new(0, 5, 1, 0)
+Type.ZIndex = 1
+Type.ClipsDescendants = false
+
+
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.Parent = ClientLogs
+UIListLayout.Name = "UIListLayout"
+UIListLayout.Padding = UDim.new(0, 0)
+UIListLayout.FillDirection = Enum.FillDirection.Vertical
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Wraps = false
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+UIListLayout.HorizontalFlex = Enum.UIFlexAlignment.None
+UIListLayout.ItemLineAlignment = Enum.ItemLineAlignment.Automatic
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Top
+UIListLayout.VerticalFlex = Enum.UIFlexAlignment.None
+
+
+local Options = Instance.new("Frame")
+Options.Parent = Main
+Options.Name = "Options"
+Options.BorderColor3 = Color3.new(0, 0, 0)
+Options.BorderMode = Enum.BorderMode.Outline
+Options.BorderSizePixel = 0
+Options.Interactable = true
+Options.Rotation = 0
+Options.Visible = true
+Options.AnchorPoint = Vector2.new(0, 0)
+Options.BackgroundColor3 = Color3.new(255, 255, 255)
+Options.BackgroundTransparency = 2
+Options.LayoutOrder = 0
+Options.Position = UDim2.new(0.2750000059604645, 0, 0.7333333492279053, 0)
+Options.Size = UDim2.new(0.7249999642372131, 0, 0.2666666805744171, 0)
+Options.ZIndex = 1
+Options.ClipsDescendants = false
+
+
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.Parent = Options
+UIListLayout.Name = "UIListLayout"
+UIListLayout.Padding = UDim.new(0, 10)
+UIListLayout.FillDirection = Enum.FillDirection.Horizontal
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Wraps = true
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left
+UIListLayout.HorizontalFlex = Enum.UIFlexAlignment.None
+UIListLayout.ItemLineAlignment = Enum.ItemLineAlignment.Automatic
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Top
+UIListLayout.VerticalFlex = Enum.UIFlexAlignment.None
+
+
+local CopyCode = Instance.new("TextButton")
+CopyCode.Parent = Options
+CopyCode.Name = "CopyCode"
+CopyCode.Visible = true
+CopyCode.AnchorPoint = Vector2.new(0, 0)
+CopyCode.BackgroundColor3 = Color3.new(0, 145.00000655651093, 217.00001746416092)
+CopyCode.BackgroundTransparency = 0
+CopyCode.LayoutOrder = 0
+CopyCode.Position = UDim2.new(0, 0, 0, 0)
+CopyCode.Size = UDim2.new(0.30000001192092896, 0, 0.4000000059604645, 0)
+CopyCode.ZIndex = 1
+CopyCode.ClipsDescendants = false
+CopyCode.Text = "Copy Code"
+CopyCode.TextColor3 = Color3.new(255, 255, 255)
+CopyCode.RichText = false
+CopyCode.TextScaled = false
+CopyCode.TextSize = 16
+CopyCode.TextStrokeColor3 = Color3.new(0, 0, 0)
+CopyCode.TextStrokeTransparency = 1
+CopyCode.TextTransparency = 0
+CopyCode.TextWrapped = true
+CopyCode.TextXAlignment = Enum.TextXAlignment.Center
+CopyCode.TextYAlignment = Enum.TextYAlignment.Center
+CopyCode.AutoButtonColor = true
+CopyCode.Interactable = true
+CopyCode.Modal = false
+CopyCode.Rotation = 0
+
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Parent = CopyCode
+UIStroke.Name = "UIStroke"
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.BorderOffset = UDim.new(0, 0)
+UIStroke.Color = Color3.new(0, 92.00000211596489, 138.00000697374344)
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Thickness = 1.5
+UIStroke.Transparency = 0
+UIStroke.Enabled = true
+UIStroke.ZIndex = 1
+
+
+local UIPadding = Instance.new("UIPadding")
+UIPadding.Parent = Options
+UIPadding.Name = "UIPadding"
+UIPadding.PaddingBottom = UDim.new(0, 10)
+UIPadding.PaddingTop = UDim.new(0, 10)
+UIPadding.PaddingLeft = UDim.new(0, 10)
+UIPadding.PaddingRight = UDim.new(0, 10)
+
+
+local CopyPath = Instance.new("TextButton")
+CopyPath.Parent = Options
+CopyPath.Name = "CopyPath"
+CopyPath.Visible = true
+CopyPath.AnchorPoint = Vector2.new(0, 0)
+CopyPath.BackgroundColor3 = Color3.new(0, 145.00000655651093, 217.00001746416092)
+CopyPath.BackgroundTransparency = 0
+CopyPath.LayoutOrder = 0
+CopyPath.Position = UDim2.new(0, 0, 0, 0)
+CopyPath.Size = UDim2.new(0.30000001192092896, 0, 0.4000000059604645, 0)
+CopyPath.ZIndex = 1
+CopyPath.ClipsDescendants = false
+CopyPath.Text = "Copy Path"
+CopyPath.TextColor3 = Color3.new(255, 255, 255)
+CopyPath.RichText = false
+CopyPath.TextScaled = false
+CopyPath.TextSize = 16
+CopyPath.TextStrokeColor3 = Color3.new(0, 0, 0)
+CopyPath.TextStrokeTransparency = 1
+CopyPath.TextTransparency = 0
+CopyPath.TextWrapped = true
+CopyPath.TextXAlignment = Enum.TextXAlignment.Center
+CopyPath.TextYAlignment = Enum.TextYAlignment.Center
+CopyPath.AutoButtonColor = true
+CopyPath.Interactable = true
+CopyPath.Modal = false
+CopyPath.Rotation = 0
+
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Parent = CopyPath
+UIStroke.Name = "UIStroke"
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.BorderOffset = UDim.new(0, 0)
+UIStroke.Color = Color3.new(0, 92.00000211596489, 138.00000697374344)
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Thickness = 1.5
+UIStroke.Transparency = 0
+UIStroke.Enabled = true
+UIStroke.ZIndex = 1
+
+
+local RunCode = Instance.new("TextButton")
+RunCode.Parent = Options
+RunCode.Name = "RunCode"
+RunCode.Visible = true
+RunCode.AnchorPoint = Vector2.new(0, 0)
+RunCode.BackgroundColor3 = Color3.new(0, 145.00000655651093, 217.00001746416092)
+RunCode.BackgroundTransparency = 0
+RunCode.LayoutOrder = 0
+RunCode.Position = UDim2.new(0, 0, 0, 0)
+RunCode.Size = UDim2.new(0.30000001192092896, 0, 0.4000000059604645, 0)
+RunCode.ZIndex = 1
+RunCode.ClipsDescendants = false
+RunCode.Text = "Run Code"
+RunCode.TextColor3 = Color3.new(255, 255, 255)
+RunCode.RichText = false
+RunCode.TextScaled = false
+RunCode.TextSize = 16
+RunCode.TextStrokeColor3 = Color3.new(0, 0, 0)
+RunCode.TextStrokeTransparency = 1
+RunCode.TextTransparency = 0
+RunCode.TextWrapped = true
+RunCode.TextXAlignment = Enum.TextXAlignment.Center
+RunCode.TextYAlignment = Enum.TextYAlignment.Center
+RunCode.AutoButtonColor = true
+RunCode.Interactable = true
+RunCode.Modal = false
+RunCode.Rotation = 0
+
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Parent = RunCode
+UIStroke.Name = "UIStroke"
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.BorderOffset = UDim.new(0, 0)
+UIStroke.Color = Color3.new(0, 92.00000211596489, 138.00000697374344)
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Thickness = 1.5
+UIStroke.Transparency = 0
+UIStroke.Enabled = true
+UIStroke.ZIndex = 1
+
+
+local ClearLogs = Instance.new("TextButton")
+ClearLogs.Parent = Options
+ClearLogs.Name = "ClearLogs"
+ClearLogs.Visible = true
+ClearLogs.AnchorPoint = Vector2.new(0, 0)
+ClearLogs.BackgroundColor3 = Color3.new(0, 145.00000655651093, 217.00001746416092)
+ClearLogs.BackgroundTransparency = 0
+ClearLogs.LayoutOrder = 0
+ClearLogs.Position = UDim2.new(0, 0, 0, 0)
+ClearLogs.Size = UDim2.new(0.30000001192092896, 0, 0.4000000059604645, 0)
+ClearLogs.ZIndex = 1
+ClearLogs.ClipsDescendants = false
+ClearLogs.Text = "Clear Logs"
+ClearLogs.TextColor3 = Color3.new(255, 255, 255)
+ClearLogs.RichText = false
+ClearLogs.TextScaled = false
+ClearLogs.TextSize = 16
+ClearLogs.TextStrokeColor3 = Color3.new(0, 0, 0)
+ClearLogs.TextStrokeTransparency = 1
+ClearLogs.TextTransparency = 0
+ClearLogs.TextWrapped = true
+ClearLogs.TextXAlignment = Enum.TextXAlignment.Center
+ClearLogs.TextYAlignment = Enum.TextYAlignment.Center
+ClearLogs.AutoButtonColor = true
+ClearLogs.Interactable = true
+ClearLogs.Modal = false
+ClearLogs.Rotation = 0
+
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Parent = ClearLogs
+UIStroke.Name = "UIStroke"
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.BorderOffset = UDim.new(0, 0)
+UIStroke.Color = Color3.new(0, 92.00000211596489, 138.00000697374344)
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Thickness = 1.5
+UIStroke.Transparency = 0
+UIStroke.Enabled = true
+UIStroke.ZIndex = 1
+
+
